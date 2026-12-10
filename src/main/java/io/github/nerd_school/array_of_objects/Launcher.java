@@ -1,6 +1,6 @@
 package io.github.nerd_school.array_of_objects;
 
-import io.github.nerd_school.rocket.CustomJPanel;
+import io.github.nerd_school.array_of_objects.*;
 import io.github.nerd_school.rocket.Rocket;
 
 import javax.swing.*;

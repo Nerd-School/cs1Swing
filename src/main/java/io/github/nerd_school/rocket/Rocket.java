@@ -39,10 +39,10 @@ public class Rocket {
         Graphics2D g2d = (Graphics2D) g;
 
         // make a set of points that can be modified by the position and scale
-        int[] newShipXPoints = shipXPoints;
-        int[] newShipYPoints = shipYPoints;
-        int[] newExhaustXPoints = exhaustXPoints;
-        int[] newExhaustYPoints = exhaustYPoints;
+        int[] newShipXPoints = shipXPoints.clone();
+        int[] newShipYPoints = shipYPoints.clone();
+        int[] newExhaustXPoints = exhaustXPoints.clone();
+        int[] newExhaustYPoints = exhaustYPoints.clone();
 
         // creates scale multipliers for the points
         double xScale = width/64.0;
@@ -69,9 +69,9 @@ public class Rocket {
         g2d.rotate(Math.toRadians(90), x, y);
 
         g2d.setColor(Color.WHITE);
-        Font shipText = new Font("Serif", Font.BOLD, 24);
+        Font shipText = new Font("Serif", Font.BOLD, (int) (24 * xScale));
         g2d.setFont(shipText);
-        g2d.drawString(text, x-120, y-35);
+        g2d.drawString(text, x-((int) (120*xScale)), y-((int)(35*yScale)));
 
         g2d.drawImage(SPACEX_IMAGE, x- (int) (60*xScale), y- (int) (55*yScale), (int)(50 * xScale), (int)(50*yScale), null);
 
