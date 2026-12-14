@@ -47,7 +47,8 @@ public class RObject extends Rocket {
             ySpeed += yAcceleration;
             y-=ySpeed;
         } else {
-            y = 600 + (int) (0.5 * height);
+            // makes it loop when not commented
+//            y = 600 + (int) (0.5 * height);
         }
     }
 
