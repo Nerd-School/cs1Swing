@@ -28,7 +28,7 @@ public class CustomJPanel extends JPanel {
         rockets[4] = new RObject(1150, 450, 0.4, true, "S42", g);
 
         for (RObject rocket : rockets) {
-            rocket.drawRocket(g);
+            rocket.drawRocket();
         }
 
     }
